@@ -10,8 +10,8 @@
   },
   "devDependencies": {
     "@doctc/arc42": "0.38.0",
-    "@lernapps/app-templates": "github:lernapps/app-templates#5799517f88beb74864f2a41da6f609af3b56d25a",
-    "@lernapps/tooling": "github:lernapps/tooling#df005ee5770f3619cfd6bef9db444afa4a83ac7d",
+    "@lernapps/app-templates": "github:lernapps/app-templates#d2919f2bac5836a23254a11b6464b152d3affc83",
+    "@lernapps/tooling": "github:lernapps/tooling#d59565e75831bd7d9f1cf52890e4feea0da13850",
     "typescript": "6.0.3",
     "vite-plus": "1.0.0",
     "vue-tsc": "3.3.14"
